@@ -25,6 +25,7 @@ body {
   justify-content: center;
   padding: 10px;
   background: var(--Grey-900);
+  position: relative;
 }
 
 p {
