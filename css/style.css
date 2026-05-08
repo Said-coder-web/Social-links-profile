@@ -1,0 +1,111 @@
+/*=== Start Glubal Roule ===*/
+:root {
+  --Green: hsl(75, 94%, 57%);
+
+  --White: hsl(0, 0%, 100%);
+
+  --Grey-700: hsl(0, 0%, 20%);
+  --Grey-800: hsl(0, 0%, 12%);
+  --Grey-900: hsl(0, 0%, 8%);
+}
+
+* {
+  box-sizing: border-box;
+  -webkit-box-sizing: border-box;
+  -moz-box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  height: 100vh;
+  font-family: "Inter", sans-serif;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 10px;
+  background: var(--Grey-900);
+}
+
+p {
+  font-size: 14px;
+}
+
+ul {
+  list-style: none;
+}
+
+a {
+  text-decoration: none;
+}
+/*=== End Glubal Roule ===*/
+
+/*=== Start Task ===*/
+.card-profile {
+  padding: 30px 40px;
+  background: var(--Grey-800);
+  color: var(--White);
+  text-align: center;
+  box-shadow:
+    0 8px 32px rgba(0, 0, 0, 0.4),
+    0 2px 8px rgba(0, 0, 0, 0.3),
+    inset 0 1px 0 rgba(255, 255, 255, 0.05);
+  border-radius: 10px;
+  -webkit-border-radius: 10px;
+  -moz-border-radius: 10px;
+  -ms-border-radius: 10px;
+  -o-border-radius: 10px;
+
+  img {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    -webkit-border-radius: 50%;
+    -moz-border-radius: 50%;
+    -ms-border-radius: 50%;
+    -o-border-radius: 50%;
+  }
+  .title-profile {
+    margin-block: 30px;
+
+    h1 {
+      margin-bottom: 10px;
+      font-size: 1.5rem;
+    }
+
+    h3 {
+      margin-bottom: 40px;
+      color: var(--Green);
+      font-size: 0.85rem;
+    }
+  }
+
+  .social {
+    display: grid;
+    gap: 10px;
+
+    a {
+      font-size: 14px;
+      font-weight: 600;
+      background: var(--Grey-700);
+      color: var(--White);
+      padding: 10px;
+      border-radius: 8px;
+      -webkit-border-radius: 8px;
+      -moz-border-radius: 8px;
+      -ms-border-radius: 8px;
+      -o-border-radius: 8px;
+      transition: 0.3s;
+      -webkit-transition: 0.3s;
+      -moz-transition: 0.3s;
+      -ms-transition: 0.3s;
+      -o-transition: 0.3s;
+
+      &:hover {
+        background: var(--Green);
+        color: var(--Grey-700);
+      }
+    }
+  }
+}
+/*=== End Task ===*/
